@@ -69,3 +69,7 @@ Copyright (c) 2026 Heywood Geblomi.
 The earlier AGPLv3 + paid commercial dual license has been replaced by MIT (see [COMMERCIAL.md](COMMERCIAL.md)). Third-party notes are in [NOTICE](NOTICE).
 
 Kernel: [GyroRank](https://github.com/HeywoodGeblomi/GyroRank) Fenwick-only (library; not promoted as an OS).
+
+## Related repositories (archived)
+
+- [real-estate-deal-sieve](https://github.com/HeywoodGeblomi/real-estate-deal-sieve): Thin multi-objective weak-dominance sieve for real-estate deals. Archived (read-only); folded here.
