@@ -1,0 +1,12 @@
+NOTICE — Third-party components
+================================
+
+The MIT License in LICENSE applies to the original PrymGyroSort work
+(Copyright (c) 2026 Heywood Geblomi). It does not re-license third-party
+code.
+
+The vendored `gyro_rank.hpp` is the author's own GyroRank header (MIT; see
+https://github.com/HeywoodGeblomi/GyroRank). That header can optionally use
+pdqsort (Orson Peters, https://github.com/orlp/pdqsort) if `pdqsort.h` is on
+the include path. That file is not distributed here; if you download it, it
+stays under its own zlib-style license, and you must keep its notice.

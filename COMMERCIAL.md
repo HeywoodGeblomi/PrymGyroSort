@@ -1,29 +1,9 @@
-# Commercial Licensing
+# Licensing
 
-This project is dual-licensed.
+PrymGyroSort is licensed under the MIT License. See [LICENSE](LICENSE).
 
-| Use case | License |
-|----------|--------|
-| Research, evaluation, non-production, non-commercial | AGPLv3 (see LICENSE) |
-| Production deployment, embedding, SaaS, redistribution as product | **Paid commercial license required** |
+No commercial license is needed or offered. Use, modification, embedding, hosting and redistribution, including in commercial products, are allowed under the MIT terms, as long as the copyright and permission notice are kept.
 
-## What the commercial grant covers
+The earlier AGPLv3 + paid commercial dual license has been replaced by MIT. Copies obtained earlier were received under the terms in force at that time; those terms are not changed by this file.
 
-- Closed embedding and distribution without AGPL source obligations
-- SaaS / hosted use without network-use source disclosure
-- Optional support and limited warranty terms (by agreement)
-
-## What it does not cover
-
-- Re-licensing under MIT/BSD/Apache or similar
-- Removal of copyright notices
-- Third-party components (they keep their original licenses)
-
-## Contact
-
-To request a commercial license or pricing:
-
-**Heywood Geblomi** — copyright holder  
-Open an issue titled `Commercial license request` on this repository, or contact the address listed on the GitHub profile.
-
-Pricing tiers and signed grant terms are provided on request. No payment processor is integrated into this repository.
+Third-party code is covered in [NOTICE](NOTICE).

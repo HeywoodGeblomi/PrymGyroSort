@@ -1,15 +1,10 @@
 # Contributing
 
-## License and CLA
+## License
 
-This project is dual-licensed (AGPLv3 + Commercial). Copyright is held solely by Heywood Geblomi.
+This project is licensed under the MIT License (see [LICENSE](LICENSE)). Copyright is held solely by Heywood Geblomi.
 
-Before any external pull request is merged, contributors must sign a Contributor License Agreement (CLA) / Copyright Assignment Agreement that grants the project the right to re-license contributions under both the AGPLv3 and the commercial license.
-
-Until the CLA Assistant (or equivalent) is active on the organization:
-
-- External PRs that touch licensed source will be closed with a request to complete the CLA.
-- Trivial documentation-only fixes may be accepted at the maintainer's discretion.
+By submitting a contribution, you license it under the same MIT License. No Contributor License Agreement is required.
 
 ## Code
 
@@ -22,4 +17,4 @@ Until the CLA Assistant (or equivalent) is active on the organization:
 1. Open an issue describing the change.
 2. Fork, branch, implement.
 3. Ensure tests pass.
-4. Submit PR and complete CLA when prompted.
+4. Submit a pull request.
