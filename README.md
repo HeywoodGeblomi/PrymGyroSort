@@ -62,11 +62,10 @@ python3 python/pair_sieve_cli.py --prove --json
 
 ## License
 
-**Dual licensed.**
-
-- Non-commercial / research / evaluation / non-production → **AGPLv3** (see [LICENSE](LICENSE) and [LICENSE-AGPL](LICENSE-AGPL))
-- Any commercial use, production deployment, embedding, SaaS, or redistribution as product → **requires a commercial license** from the copyright holder (see [LICENSE-COMMERCIAL](LICENSE-COMMERCIAL) and [COMMERCIAL.md](COMMERCIAL.md)).
+Licensed under the **MIT License** (see [LICENSE](LICENSE)).
 
 Copyright (c) 2026 Heywood Geblomi.
+
+The earlier AGPLv3 + paid commercial dual license has been replaced by MIT (see [COMMERCIAL.md](COMMERCIAL.md)). Third-party notes are in [NOTICE](NOTICE).
 
 Kernel: [GyroRank](https://github.com/HeywoodGeblomi/GyroRank) Fenwick-only (library; not promoted as an OS).
