@@ -75,7 +75,7 @@ python3 python/pair_sieve_cli.py \
   --bundle /tmp/housing_10k_bundle
 ```
 
-At `c76dee0` (after the `(x, y)` Fenwick flush) that file measures `n=10000`, `front_size=31`, identity `22cc811f06d78cf00792d4ccf941e96a09cd62b26170d9e58a93bcbc722fa67a`. Before that fix the same file measured identity `3a94ab3104a0f77f7378639f08b816ca7f76b9b00bde432542c7afd682bdb417` and `front_size=32`. The 10,000-row file is not committed.
+At `c76dee0` (after the `(x, y)` Fenwick flush) that file measures `n=10000`, `front_size=31`, identity `22cc811f06d78cf00792d4ccf941e96a09cd62b26170d9e58a93bcbc722fa67a`. Before that fix the same file measured identity `3a94ab3104a0f77f7378639f08b816ca7f76b9b00bde432542c7afd682bdb417` and `front_size=32`. The 10,000-row file is committed as `tests/fixtures/housing_10k_capped.csv`. The extra rank-1 id under equal-x batching is H01566.
 
 ## Notes
 
